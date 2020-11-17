@@ -24,6 +24,7 @@ Muito obrigado.
     <img src="https://github.com/filipealvesdef/yellowball-game-yt/blob/master/yellowball-preview.gif?raw=true">
   </a>
 </p>
+<p align="center">Animação do jogo origina de [Felipe Alves](filipealvesdef/yellowball-game-yt)<p/>
 
 ***
 
